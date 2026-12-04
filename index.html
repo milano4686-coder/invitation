@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nikah &amp; Valima · Mohammad Shaheed &amp; Juveriya</title>
+<meta name="theme-color" content="#0E2A2B">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&amp;family=Great+Vibes&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E2A2B;--bg2:#123436;--card:#153B3D;--ink:#F3EBD3;--muted:#B5C2BC;--gold:#D9B65A;--line:#2C5455;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.55;text-align:center;padding-bottom:76px}
+main{max-width:520px;margin:0 auto}
+section{padding:46px 22px;position:relative}
+section.alt{background:var(--bg2)}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 50% 0%,#1C4A4C 0%,var(--bg) 70%)}
+.ar{font-family:"Amiri","Traditional Arabic",serif;direction:rtl;color:var(--gold)}
+.script{font-family:"Great Vibes","Brush Script MT",cursive;font-weight:400}
+.eyebrow{font-size:14px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+h1{font-size:58px;line-height:1.05;margin:8px 0;color:var(--gold)}
+h1 em{display:block;font-size:30px;color:var(--ink);font-style:normal;margin:2px 0}
+h2{font-size:36px;line-height:1.15;margin:0 0 18px;color:var(--gold)}
+h3{font-size:30px;margin:2px 0 4px;color:var(--ink)}
+p{margin:6px 0}
+.muted{color:var(--muted);font-size:17px}
+.orn{display:flex;align-items:center;gap:10px;color:var(--gold);margin:18px auto;max-width:240px;font-size:12px}
+.orn:before,.orn:after{content:"";flex:1;height:1px;background:var(--gold);opacity:.6}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 16px;margin:14px 0}
+.date{font-size:23px;font-weight:600;color:var(--ink)}
+.btn{display:inline-block;margin:6px 4px 0;padding:10px 20px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 16px "Cormorant Garamond",Georgia,serif;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--gold);color:var(--bg)}
+.cd{display:flex;gap:8px;justify-content:center;margin-top:14px}
+.cd div{flex:1;max-width:98px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 4px}
+.cd b{display:block;font-size:34px;color:var(--gold);line-height:1}
+.cd span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+input,textarea{width:100%;margin:6px 0;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:18px "Cormorant Garamond",Georgia,serif}
+.two{display:grid;gap:14px}
+ul{list-style:none;margin:0;padding:0}
+li{margin:3px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(14,42,43,.94);border-top:1px solid var(--line);display:flex;justify-content:center;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+.bar a,.bar button{flex:1;max-width:150px;margin:0;padding:9px 6px;font-size:15px;text-align:center}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+body.locked{overflow:hidden}
+.cover{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(24px + env(safe-area-inset-top,0px)) 24px calc(24px + env(safe-area-inset-bottom,0px));background:radial-gradient(ellipse at 50% 20%,#1F5456 0%,#0E2A2B 70%);transition:opacity .9s ease,transform .9s ease,visibility .9s}
+.cover.open{opacity:0;transform:scale(1.06);visibility:hidden;pointer-events:none}
+.cover .frame{border:1px solid var(--gold);border-radius:20px;padding:34px 22px;max-width:420px;width:100%;position:relative}
+.cover .frame:before{content:"";position:absolute;inset:6px;border:1px solid var(--line);border-radius:15px;pointer-events:none}
+.cover h1{font-size:50px}
+.cover .btn{font-size:19px;padding:12px 30px;margin-top:20px;animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(217,182,90,.45)}50%{box-shadow:0 0 0 12px rgba(217,182,90,0)}}
+.mute{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:40;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:rgba(14,42,43,.85);color:var(--gold);font-size:18px;cursor:pointer;display:none;align-items:center;justify-content:center}
+.mute.show{display:flex}
+</style>
+</head>
+<body class="locked">
+<div class="cover" id="cover">
+<div class="frame">
+<p class="ar" style="font-size:28px;margin:0">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+<div class="orn">◆</div>
+<p class="eyebrow">You are invited</p>
+<p class="muted">to the Nikah &amp; Valima of</p>
+<h1 class="script">Shaheed<em class="script">&amp;</em>Juveriya</h1>
+<p class="date" style="font-size:20px">25th &amp; 26th December 2026</p>
+<button class="btn fill" id="open" type="button">View Invitation</button>
+<p class="muted" style="font-size:14px;margin-top:14px">♪ Sound on for the best experience</p>
+</div>
+</div>
+<button class="mute" id="mute" type="button" aria-label="Toggle music">♪</button>
+<main>
+<section class="hero" id="hero">
+<p class="eyebrow">Assalamu Alaikum</p>
+<p class="muted" style="margin-bottom:18px">You are invited</p>
+<p class="ar" style="font-size:30px;margin:0">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+<div class="orn">◆</div>
+<p class="muted">Haza-min-Fazle Rabbi</p>
+<p>Mrs. &amp; Mr. Niyazahmed Ismailsaheb Mujawar<br><span class="muted">of Belagavi</span></p>
+<p class="muted">request the honour of your presence at the Nikah &amp; Valima of their nephew</p>
+<h1 class="script">Mohammad Shaheed<em class="script">&amp;</em>Juveriya</h1>
+<div class="orn">◆</div>
+<p class="date">Friday 25th &amp; Saturday 26th December 2026</p>
+<p class="muted">Belagavi</p>
+<p style="margin-top:16px"><a class="btn fill" href="#events">View Events</a></p>
+</section>
+
+<section class="alt" id="verse">
+<p class="eyebrow">Verse from the Qur’an</p>
+<p class="ar" style="font-size:25px;line-height:2">وَمِنْ آيَاتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+<p class="muted">“…He created for you spouses from among yourselves that you may find tranquillity in them, and He placed between you affection and mercy…”</p>
+<p class="eyebrow" style="margin-top:12px">Surah Ar-Rum 30:21</p>
+<p class="ar" style="font-size:34px;margin-top:20px">مبارك</p>
+<p class="muted">Two families, one celebration</p>
+</section>
+
+<section id="couple">
+<h2 class="script">The Couple</h2>
+<div class="two">
+<div class="card"><p class="eyebrow">The Groom</p><h3>Mohammad Shaheed</h3><p class="muted">Son of Mrs. Hameeda &amp; Late Riyaz Ahmed I. Mujawar<br>Bailhongal</p></div>
+<div class="card"><p class="eyebrow">The Bride</p><h3>Juveriya</h3><p class="muted">Daughter of Alhaj S. Abdul Raheem<br>Superintending Engineer, KPTCL Hubli</p></div>
+</div>
+<p class="muted" style="margin-top:14px">May Allah guide this marriage with the best of love, understanding, happiness, prosperity &amp; success. Ameen!</p>
+</section>
+
+<section class="alt" id="events">
+<p class="eyebrow">The Celebrations</p>
+<h2 class="script">Join Us</h2>
+<div class="card">
+<p class="eyebrow">Friday · Nikah</p>
+<p class="date">25th December 2026</p>
+<p>After Namaz-e-Maghrib, Insha-Allah</p>
+<p class="muted">Masjide-Al-Furqan,<br>Auto Nagar, Belagavi</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Masjid+Al+Furqan+Auto+Nagar+Belagavi">Get Directions</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikah%20-%20Shaheed%20%26%20Juveriya&amp;dates=20261225T123000Z/20261225T143000Z&amp;location=Masjide-Al-Furqan%2C%20Auto%20Nagar%2C%20Belagavi">Add to Calendar</a>
+</div>
+<div class="card">
+<p class="eyebrow">Friday · Dinner thereafter</p>
+<p class="date">25th December 2026</p>
+<p class="muted">Harsha Clover Banquet &amp; Conventions,<br>Auto Nagar, Belagavi</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Harsha+Clover+Banquet+Conventions+Auto+Nagar+Belagavi">Get Directions</a>
+</div>
+<div class="card">
+<p class="eyebrow">Saturday · Valima (Reception)</p>
+<p class="date">26th December 2026</p>
+<p>Dinner from 7:00 PM onwards, Insha-Allah</p>
+<p class="muted">Pradise Marriage Hall,<br>Auto Nagar, Belagavi</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Pradise+Marriage+Hall+Auto+Nagar+Belagavi">Get Directions</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Valima%20-%20Shaheed%20%26%20Juveriya&amp;dates=20261226T133000Z/20261226T163000Z&amp;location=Pradise%20Marriage%20Hall%2C%20Auto%20Nagar%2C%20Belagavi">Add to Calendar</a>
+</div>
+<p class="muted">Presents in blessings only</p>
+</section>
+
+<section id="count">
+<h2 class="script">Counting the Moments</h2>
+<p class="muted" id="cdlabel">Until the Nikah · Friday 25th December 2026</p>
+<div class="cd"><div><b id="d">00</b><span>Days</span></div><div><b id="h">00</b><span>Hours</span></div><div><b id="m">00</b><span>Minutes</span></div><div><b id="s">00</b><span>Seconds</span></div></div>
+</section>
+
+<section class="alt" id="dua">
+<p class="eyebrow">With love &amp; prayers</p>
+<h2 class="script">Send Your Duas</h2>
+<p class="muted">Leave a few words of blessing. WhatsApp will open with your message ready to send.</p>
+<input id="nm" type="text" placeholder="Your name" autocomplete="name">
+<textarea id="ms" rows="3" placeholder="Your dua / message"></textarea>
+<a class="btn fill" id="send" target="_blank" rel="noopener" href="https://wa.me/919845216181">Send via WhatsApp</a>
+</section>
+
+<section id="family">
+<p class="eyebrow">With duas from</p>
+<h2 class="script">Our Families</h2>
+<div class="two">
+<div class="card"><p style="font-weight:600;margin:0">Mrs. &amp; Mr. Niyazahmed I. Mujawar &amp; Family</p><p class="muted">Belagavi</p></div>
+<div class="card"><p style="font-weight:600;margin:0">Alhaj S. Abdul Raheem &amp; Family</p><p class="muted">Hubli</p></div>
+</div>
+</section>
+
+<section class="alt" id="compliments">
+<p class="eyebrow">With love and warm wishes</p>
+<h2 class="script">Best Compliments</h2>
+<p style="font-size:22px;font-weight:600;margin-bottom:2px">Mrs. Vaheeda &amp; Mr. Sarfraz I. Mujawar</p>
+<p>Mujawar &amp; Attar Family, Relatives &amp; Friends</p>
+<div class="orn">◆</div>
+<p class="eyebrow">From</p>
+<p style="font-weight:600">Niyazahmed I. Mujawar<br>Md. Shaheed R. Mujawar</p>
+<p class="muted">Moti Mahal Homes, 2nd floor, flat No. 203,<br>6th Cross, Sadashiv Nagar, Belagavi</p>
+<a class="btn" href="tel:+919845216181">98452 16181</a>
+<a class="btn" href="tel:+919945625861">99456 25861</a>
+</section>
+
+<section id="end">
+<p class="ar" style="font-size:25px;line-height:2">بارك الله لكما وبارك عليكما وجمع بينكما في خير</p>
+<p class="muted">“May Allah bless you both, shower blessings upon you, and unite you in goodness.”</p>
+<div class="orn">◆</div>
+<p>Your presence and duas will make our joy complete.</p>
+<p class="muted">In shā’ Allāh, we look forward to welcoming you.</p>
+<p style="margin-top:14px"><a class="btn" href="#hero">↑ Back to top</a></p>
+</section>
+</main>
+
+<div class="bar">
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Pradise+Marriage+Hall+Auto+Nagar+Belagavi">Directions</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Valima%20-%20Shaheed%20%26%20Juveriya&amp;dates=20261226T133000Z/20261226T163000Z&amp;location=Pradise%20Marriage%20Hall%2C%20Auto%20Nagar%2C%20Belagavi">Calendar</a>
+<a class="btn fill" id="share" target="_blank" rel="noopener" href="https://wa.me/?text=You%20are%20invited%20to%20the%20Nikah%20and%20Valima%20of%20Mohammad%20Shaheed%20%26%20Juveriya%2C%20Belagavi.%20https%3A%2F%2Fclaude.ai%2Fartifact%2F5pbtxBwLrNtsugaWy7ho7w">Share</a>
+</div>
+
+<script>
+(function(){
+var t=new Date("2026-12-25T18:00:00+05:30").getTime();
+var lab=document.getElementById("cdlabel");
+function p(n){return n<10?"0"+n:""+n}
+function tick(){
+var diff=t-Date.now();
+if(diff<0){lab.textContent="With love and duas, the celebrations have begun";diff=0}
+var s=Math.floor(diff/1000);
+document.getElementById("d").textContent=p(Math.floor(s/86400));
+document.getElementById("h").textContent=p(Math.floor(s%86400/3600));
+document.getElementById("m").textContent=p(Math.floor(s%3600/60));
+document.getElementById("s").textContent=p(s%60);
+}
+tick();setInterval(tick,1000);
+var ctx=null,master=null,started=false,muted=false,loop=null;
+var sc=[293.66,311.13,369.99,392,440,466.16,523.25,587.33];
+var seq=[4,3,2,1,2,3,4,6,5,4,3,2,1,2,0,-1,2,3,4,5,4,3,2,1,2,4,3,2,1,0,0,-1];
+function note(f,t,d,ty,v){var o=ctx.createOscillator(),g=ctx.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(v,t+0.06);g.gain.exponentialRampToValueAtTime(0.0001,t+d);o.connect(g);g.connect(master);o.start(t);o.stop(t+d+0.05);}
+function phrase(){var t=ctx.currentTime+0.05,step=0.7;
+note(146.83,t,22.4,'sine',0.11);note(220,t,22.4,'sine',0.07);note(293.66,t,22.4,'triangle',0.035);
+seq.forEach(function(i,k){if(i>=0)note(sc[i],t+k*step,1.7,'triangle',0.12)});}
+function startMusic(){
+try{
+var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+ctx=new AC();master=ctx.createGain();master.gain.value=0.6;
+var dl=ctx.createDelay(1);dl.delayTime.value=0.38;var fb=ctx.createGain();fb.gain.value=0.38;
+master.connect(ctx.destination);master.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(ctx.destination);
+if(ctx.state==='suspended')ctx.resume();
+phrase();loop=setInterval(phrase,22400);started=true;
+}catch(e){}}
+var mb=document.getElementById('mute');
+document.getElementById('open').addEventListener('click',function(){
+startMusic();
+var c=document.getElementById('cover');c.classList.add('open');
+document.body.classList.remove('locked');
+if(started){mb.classList.add('show');mb.textContent='🔊'}
+window.scrollTo(0,0);
+});
+mb.addEventListener('click',function(){
+if(!ctx)return;
+try{
+if(muted){ctx.resume();muted=false;mb.textContent='🔊'}
+else{ctx.suspend();muted=true;mb.textContent='🔇'}
+}catch(e){}
+});
+document.getElementById("send").addEventListener("click",function(){
+var n=document.getElementById("nm").value.trim();
+var m=document.getElementById("ms").value.trim();
+var txt="Assalamu Alaikum. "+(m||"May Allah bless Shaheed & Juveriya and unite them in goodness. Ameen.")+(n?" — "+n:"");
+this.href="https://wa.me/919845216181?text="+encodeURIComponent(txt);
+});
+document.getElementById("share").addEventListener("click",function(){
+var u=location.href;
+var msg="You are invited to the Nikah (Fri 25 Dec 2026) & Valima (Sat 26 Dec 2026, 7 PM) of Mohammad Shaheed & Juveriya, Belagavi.";
+this.href="https://wa.me/?text="+encodeURIComponent(msg+" "+u);
+});
+})();
+</script>
+</body>
+</html>
